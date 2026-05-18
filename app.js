@@ -239,7 +239,7 @@ function setTabs(scene) {
 }
 
 function iqviaMark() {
-  return html`<div class="iqvia-mark"><span></span><strong>IQVIA</strong></div>`;
+  return html`<div class="iqvia-mark"><strong>IQVIA</strong></div>`;
 }
 
 function processFlow() {

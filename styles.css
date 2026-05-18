@@ -77,24 +77,15 @@ button.primary {
 .header-brand {
   display: flex;
   align-items: center;
-  gap: 10px;
   color: var(--navy);
   white-space: nowrap;
 }
 
 .header-brand strong {
-  font-size: 25px;
+  font-size: 26px;
   font-weight: 600;
-}
-
-.mini-iqvia-mark {
-  width: 54px;
-  height: 32px;
-  background:
-    linear-gradient(#1ca6d2 0 0) 0 3px/50px 5px no-repeat,
-    linear-gradient(#90b7c9 0 0) 18px 12px/36px 5px no-repeat,
-    linear-gradient(#0875a8 0 0) 0 21px/50px 5px no-repeat,
-    linear-gradient(#1ca6d2 0 0) 10px 29px/42px 5px no-repeat;
+  letter-spacing: 1px;
+  color: #0875a8;
 }
 
 .nav-tabs {
@@ -356,24 +347,12 @@ button.primary {
 .iqvia-mark {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
   color: #0875a8;
-}
-
-.iqvia-mark span {
-  width: 70px;
-  height: 42px;
-  background:
-    linear-gradient(#1ca6d2 0 0) 0 4px/62px 7px no-repeat,
-    linear-gradient(#90b7c9 0 0) 22px 14px/48px 7px no-repeat,
-    linear-gradient(#0875a8 0 0) 0 24px/62px 7px no-repeat,
-    linear-gradient(#1ca6d2 0 0) 12px 34px/50px 7px no-repeat;
-  border-radius: 4px;
 }
 
 .iqvia-mark strong {
   font-size: 38px;
-  letter-spacing: 7px;
+  letter-spacing: 4px;
   font-weight: 500;
 }
 
@@ -2201,21 +2180,6 @@ td {
   border-radius: 8px;
   background: #fff;
   box-shadow: 0 12px 28px rgba(3,45,96,.1);
-}
-
-.process-flow article::after {
-  content: "";
-  position: absolute;
-  right: -15px;
-  top: 46px;
-  width: 28px;
-  height: 2px;
-  background: #0875a8;
-}
-
-.process-flow article:nth-child(4)::after,
-.process-flow article:nth-child(8)::after {
-  display: none;
 }
 
 .process-flow b {
