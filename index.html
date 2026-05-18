@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IQVIA CLM</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="sfdc-header">
+      <div class="launcher" aria-hidden="true">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+      <div class="header-brand" aria-label="IQVIA CLM">
+        <span class="mini-iqvia-mark"></span>
+        <strong>IQVIA CLM</strong>
+      </div>
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-nav-home>Home</button>
+        <button class="nav-tab" data-nav-contracts>Contracts</button>
+        <button class="nav-tab" data-nav-contract hidden>00000102 | Contract</button>
+        <button class="nav-tab" data-nav-word hidden>IQVIA Site Agreement</button>
+        <button class="nav-tab" data-nav-approval hidden>Approval Request</button>
+        <button class="nav-tab" data-nav-esign hidden>Document E-Signature</button>
+      </nav>
+      <div class="global-search">Search...</div>
+      <div class="header-icons">
+        <button class="utility mascot" aria-label="Assistant"></button>
+        <button class="utility favorites" aria-label="Favorites"></button>
+        <button class="utility add" aria-label="Create"></button>
+        <button class="utility trail" aria-label="Trailhead"></button>
+        <button class="utility help" aria-label="Help"></button>
+        <button class="utility setup" aria-label="Setup"></button>
+        <button class="utility bell" aria-label="Notifications"><span>1</span></button>
+        <div class="user-photo" aria-label="Logged in user"></div>
+      </div>
+    </header>
+
+    <main id="surface" class="surface"></main>
+
+    <div id="modalLayer" class="modal-layer" hidden></div>
+    <div id="toast" class="toast" hidden></div>
+
+    <aside class="journey-nudge">
+      <div>
+        <span id="stepCounter"></span>
+        <strong id="stepTitle"></strong>
+      </div>
+      <div class="nudge-actions">
+        <button id="prevBtn">Back</button>
+        <button id="nextBtn" class="primary">Next step</button>
+      </div>
+    </aside>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
